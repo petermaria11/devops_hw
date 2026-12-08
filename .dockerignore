@@ -1,0 +1,8 @@
+node_modules
+monitoring
+.git
+.github
+tests
+Dockerfile
+docker-compose.yml
+README.md
